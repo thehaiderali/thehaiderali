@@ -1,29 +1,26 @@
-<div align="center">
-  <h1>Haider Ali</h1>
-  <p>Web · Data · Applied AI</p>
-  <a href="https://thehaiderali.com/">Website</a> ·
-  <a href="https://www.linkedin.com/in/thehaideraly/">LinkedIn</a> ·
-  <a href="https://github.com/thehaiderali?tab=repositories">Repositories</a>
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=thehaiderali&amp;label=Profile%20views&amp;color=334155&amp;style=flat" alt="Profile views" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Haider Ali. A line chart of S&P 500 companies fanning out from one starting point.">
+</picture>
 
-### About
+<sub>Each line is one S&P 500 company, measured from 1 October 2026. The prices come from <a href="https://github.com/thehaiderali/dav-medallion-pipeline">my own pipeline</a>, and <a href="https://github.com/thehaiderali/thehaiderali/blob/main/scripts/draw_header.py">a small script</a> redraws the chart every week.</sub>
 
-I'm a software developer interested in web applications, data engineering, and applied AI. I learn by building projects and sharing the work here.
+<br>
 
-### Selected work
+I'm a full-stack developer. I build web apps and the data pipelines behind charts like this one.
 
-| Project | What it explores |
-| --- | --- |
-| [S&P 500 lakehouse](https://github.com/thehaiderali/dav-medallion-pipeline) | A Python and Databricks pipeline for market data, with Bronze and Silver tables, validation, and audit logs. |
-| [CONTREON](https://github.com/thehaiderali/contreon) | A team project for creator subscriptions, built with React, Node.js, MongoDB, and Stripe. |
-| [WebSocket Tic Tac Toe](https://github.com/thehaiderali/game) | A real-time two-player game using JavaScript and WebSockets. |
+**[S&P 500 lakehouse](https://github.com/thehaiderali/dav-medallion-pipeline)**<br>
+A scheduled job commits one more day of prices every night. Databricks takes them from raw files to tables ready for Power BI. Loading the same day twice changes nothing in the clean tables, and bad rows are set aside with a reason.<br>
+<sub>Python, PySpark, Delta Lake, GitHub Actions</sub>
 
-### Tools I've used
+**[CONTREON](https://github.com/thehaiderali/contreon)**<br>
+A membership platform where creators sell subscriptions and get paid through Stripe Connect. It has video, chat, audio transcription and creator analytics. I wrote frontend and backend code in a team of three.<br>
+<sub>React, Node.js, MongoDB, Stripe, Mux</sub>
 
-`Python` · `JavaScript` · `TypeScript` · `React` · `Node.js` · `SQL` · `Databricks`
+**[Tic-tac-toe over WebSockets](https://github.com/thehaiderali/game)**<br>
+Two browsers, one board, and a server that does the refereeing. It pairs the players, rejects moves made out of turn and calls the winner.<br>
+<sub>JavaScript, Node.js, ws</sub>
 
-<p align="center">
-  <a href="https://thehaiderali.com/">thehaiderali.com</a>
-</p>
+<br>
+
+[thehaiderali.com](https://thehaiderali.com/) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/thehaideraly/)
