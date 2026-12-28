@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Haider Ali. A line chart of S&P 500 companies fanning out from one starting point.">
-</picture>
-
-<sub>Each line is one S&P 500 company, measured from 1 October 2026. The prices come from <a href="https://github.com/thehaiderali/dav-medallion-pipeline">my own pipeline</a>, and <a href="https://github.com/thehaiderali/thehaiderali/blob/main/scripts/draw_header.py">a small script</a> redraws the chart every week.</sub>
 
 <br>
 
